@@ -43,6 +43,7 @@ export async function sendMessage() {
         return;
     }
     displayMode(false);
+    responseDiv.innerHTML = "送信中...";
     await randomWait(1000, 5000);
     responseDiv.innerHTML = `${type}が入力しています...`;
     const response = await friend.generate(message);
