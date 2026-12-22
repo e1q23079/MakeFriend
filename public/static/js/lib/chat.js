@@ -16,7 +16,12 @@ export async function generate(value) {
         `あなたは${type}です。タメ口で気軽に一言で返すようにしてください。`
     );
     responseDiv.innerHTML = `${type}を生成中...`;
-    await friend.init();
+    try {
+        await friend.init();
+    } catch (error) {
+        responseDiv.innerHTML = `エラーが発生しました: ${error.message}`;
+        return;
+    }
     responseDiv.innerHTML = `${type}が生成されました。`;
     displayMode(true);
 }

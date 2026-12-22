@@ -21,6 +21,7 @@ export class Friend {
             console.log("LLM initialized successfully");
         } catch (error) {
             console.error("Error initializing LLM:", error);
+            throw error;
         }
     }
 
