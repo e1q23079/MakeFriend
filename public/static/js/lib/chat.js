@@ -16,14 +16,14 @@ export async function generate(value) {
         "LiquidAI/LFM2.5-1.2B-JP-202606-ONNX",
         `あなたは${type}です。タメ口で気軽に一言で返すようにしてください。`
     );
-    responseDiv.innerHTML = `${type}を生成中...`;
+    responseDiv.innerHTML = `「${type}」を生成中...`;
     try {
         await friend.init();
     } catch (error) {
         responseDiv.innerHTML = `エラーが発生しました: ${error.message}`;
         return;
     }
-    responseDiv.innerHTML = `${type}が生成されました。`;
+    responseDiv.innerHTML = `「${type}」が生成されました。`;
     displayMode(true);
 }
 
@@ -45,7 +45,7 @@ export async function sendMessage() {
     displayMode(false);
     responseDiv.innerHTML = "送信中...";
     await randomWait(1000, 5000);
-    responseDiv.innerHTML = `${type}が入力しています...`;
+    responseDiv.innerHTML = `「${type}」が入力しています...`;
     const response = await friend.generate(message);
     await thinking(response);
     responseDiv.innerHTML = response;
