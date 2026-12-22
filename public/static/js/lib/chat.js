@@ -1,5 +1,6 @@
 import { Friend } from './friend.js';
 import { randomWait } from './random.js';
+import { thinking } from './thinking.js';
 
 const responseDiv = document.getElementById('response');
 const inputElement = document.getElementById('inputText');
@@ -42,9 +43,10 @@ export async function sendMessage() {
         return;
     }
     displayMode(false);
-    await randomWait(1000, 3000);
+    await randomWait(1000, 5000);
     responseDiv.innerHTML = `${type}が入力しています...`;
     const response = await friend.generate(message);
+    await thinking(response);
     responseDiv.innerHTML = response;
     displayMode(true);
     inputElement.value = '';
