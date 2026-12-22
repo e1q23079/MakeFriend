@@ -1,0 +1,23 @@
+.input-container {
+    display: flex;
+    align-items: center;
+}
+
+input{
+    width: 300px;
+    padding: 10px;
+    vertical-align: middle;
+}
+
+button{
+    padding: 10px 20px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+#response{
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 400px;
+}
