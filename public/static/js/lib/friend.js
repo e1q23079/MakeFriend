@@ -17,6 +17,7 @@ export class Friend {
                 "text-generation",
                 this.modelName,
                 { dtype: "q4f16", device: "webgpu" }
+                // { dtype: "fp32", device: "wasm", model_file_name: "model_q8"}
             );
             console.log("LLM initialized successfully");
         } catch (error) {
