@@ -4,7 +4,7 @@
 }
 
 input{
-    width: 300px;
+    width: 80%;
     padding: 10px;
     vertical-align: middle;
 }
@@ -19,5 +19,5 @@ button{
     margin-top: 20px;
     padding: 10px;
     border: 1px solid #ccc;
-    width: 400px;
+    width: 95%;
 }
