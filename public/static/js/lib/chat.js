@@ -13,7 +13,7 @@ export async function generate(value) {
 
     friend = new Friend(
         "LiquidAI/LFM2.5-1.2B-JP-202606-ONNX",
-        `あなたは${type}です。タメ口で気軽に話してください。`
+        `あなたは${type}です。タメ口で気軽に一言で返すようにしてください。`
     );
     responseDiv.innerHTML = `${type}を生成中...`;
     await friend.init();
