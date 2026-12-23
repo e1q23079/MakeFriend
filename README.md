@@ -37,7 +37,6 @@
 例として、Pythonが利用できる環境では次のコマンドを実行できます。
 
 ```bash
-cd public
 python -m http.server 8000
 ```
 
@@ -49,9 +48,7 @@ http://localhost:8000/
 
 ### VS Codeで起動する場合
 
-Live Serverなどの静的サーバー拡張機能で `public/index.html` を開くか、ターミナルで起動してください。
-
-静的サーバーはルートを `public` に設定する必要があります。
+Live Serverなどの静的サーバー拡張機能で `index.html` を開くか、ターミナルで起動してください。
 
 ## 使い方
 
@@ -68,33 +65,32 @@ Live Serverなどの静的サーバー拡張機能で `public/index.html` を開
 ```text
 MakeFriend/
 ├── README.md
-└── public/
-    ├── index.html
-    └── static/
-        ├── css/
-        │   ├── index.css
-        │   └── styles.css
-        └── js/
-            ├── index.js
-            └── lib/
-                ├── chat.js
-                ├── friend.js
-                ├── memory.js
-                └── random.js
+├── index.html
+└── static/
+    ├── css/
+    │   ├── index.css
+    │   └── styles.css
+    └── js/
+        ├── index.js
+        └── lib/
+            ├── chat.js
+            ├── friend.js
+            ├── memory.js
+            └── random.js
 ```
 
 ## ファイルの役割
 
 | ファイル | 内容 |
 | --- | --- |
-| `public/index.html` | 画面構造、チャット入力欄、応答表示領域 |
-| `public/static/js/index.js` | 相手タイプの入力とチャット生成処理の開始 |
-| `public/static/js/lib/chat.js` | 入力・送信・応答表示・相手とのやり取り |
-| `public/static/js/lib/friend.js` | Transformers.jsパイプライン、LLM生成、会話履歴 |
-| `public/static/js/lib/memory.js` | ユーザーとアシスタントの会話履歴管理 |
-| `public/static/js/lib/random.js` | 応答前のランダムな待機時間を生成 |
-| `public/static/css/styles.css` | 全体の配色と文字色 |
-| `public/static/css/index.css` | 入力欄、ボタン、応答領域のレイアウト |
+| `index.html` | 画面構造、チャット入力欄、応答表示領域 |
+| `static/js/index.js` | 相手タイプの入力とチャット生成処理の開始 |
+| `static/js/lib/chat.js` | 入力・送信・応答表示・相手とのやり取り |
+| `static/js/lib/friend.js` | Transformers.jsパイプライン、LLM生成、会話履歴 |
+| `static/js/lib/memory.js` | ユーザーとアシスタントの会話履歴管理 |
+| `static/js/lib/random.js` | 応答前のランダムな待機時間を生成 |
+| `static/css/styles.css` | 全体の配色と文字色 |
+| `static/css/index.css` | 入力欄、ボタン、応答領域のレイアウト |
 
 ## モデルの読み込みについて
 
